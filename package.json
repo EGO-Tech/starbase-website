@@ -16,7 +16,7 @@
     "@google-analytics/data": "^7.3.0",
     "@nordhealth/ag-theme-nord": "^3.0.27",
     "@nordhealth/color": "^3.1.0",
-    "@nordhealth/components": "^5.6.0",
+    "@nordhealth/components": "^5.8.0",
     "@nordhealth/css": "^5.4.0",
     "@nordhealth/fonts": "^3.0.5",
     "@nordhealth/themes": "^10.0.7",
